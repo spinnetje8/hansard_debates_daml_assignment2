@@ -1,0 +1,8 @@
+pandas
+notebook
+scikit-learn
+requests
+BeautifulSoup
+re
+time
+date
